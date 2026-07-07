@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Signed In</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        font-family: Georgia, "Times New Roman", serif;
+        background: #f7f1e7;
+        color: #24160c;
+        padding: 24px;
+      }
+      .card {
+        width: min(100%, 480px);
+        background: #fffaf3;
+        border: 1px solid rgba(104, 69, 28, 0.18);
+        border-radius: 20px;
+        padding: 24px;
+      }
+      code { word-break: break-all; }
+      p { line-height: 1.45; }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1>Signed In</h1>
+      <p>This login worked directly against the backend.</p>
+      <p>Token: <code th:text="${session.token()}"></code></p>
+      <p>For the extension flow, call this page with a `redirectUri` so the token is returned to the extension instead of shown here.</p>
+    </main>
+  </body>
+</html>

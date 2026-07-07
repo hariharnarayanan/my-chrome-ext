@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Gmail Reader Prototype",
+  "version": "0.1.0",
+  "description": "Chrome extension prototype that signs in with Google and reads Gmail messages.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Gmail Reader"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "identity",
+    "identity.email",
+    "nativeMessaging",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://localhost:8080/*",
+    "https://gmail.googleapis.com/*",
+    "https://www.googleapis.com/*"
+  ],
+  "oauth2": {
+    "client_id": "496109771144-fvq95s25frdtngdrac6sgulb30ov931v.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/gmail.readonly"
+    ]
+  }
+}

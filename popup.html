@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gmail Reader</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero">
+        <p class="eyebrow">Chrome Extension Prototype</p>
+        <h1>Gmail Reader</h1>
+        <p class="subtitle">
+          Sign in with Google, then load a small inbox preview through the Gmail API.
+        </p>
+      </header>
+
+      <section class="panel">
+        <div class="status-row">
+          <span class="status-label">App Login</span>
+          <span id="app-auth-status" class="status-value">Signed out</span>
+        </div>
+
+        <div class="status-row">
+          <span class="status-label">Gmail Access</span>
+          <span id="google-auth-status" class="status-value">Disconnected</span>
+        </div>
+
+        <label class="field">
+          <span class="field-label">Sender Filter</span>
+          <input
+            id="sender-input"
+            class="input"
+            type="email"
+            placeholder="sender@example.com"
+            autocomplete="off"
+          />
+        </label>
+
+        <div class="actions">
+          <button id="app-sign-in-button" class="button button-primary">Sign in to App</button>
+          <button id="google-sign-in-button" class="button">Connect Gmail</button>
+          <button id="refresh-button" class="button" disabled>Load messages</button>
+          <button id="log-button" class="button" disabled>Log sender messages</button>
+          <button id="sign-out-button" class="button button-muted" disabled>Sign out</button>
+        </div>
+
+        <p id="feedback" class="feedback" role="status"></p>
+      </section>
+
+      <section class="panel panel-inbox">
+        <div class="inbox-header">
+          <h2>Inbox Preview</h2>
+          <span class="caption">Last 10 inbox messages</span>
+        </div>
+        <ul id="message-list" class="message-list">
+          <li class="empty-state">Sign in to load Gmail messages.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

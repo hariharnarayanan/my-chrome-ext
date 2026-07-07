@@ -1,0 +1,9 @@
+{
+  "name": "com.example.gmail_logger",
+  "description": "Logs Gmail messages from the Chrome extension",
+  "path": "/ABSOLUTE/PATH/TO/chromeext/scripts/run-native-host.sh",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://REPLACE_WITH_EXTENSION_ID/"
+  ]
+}

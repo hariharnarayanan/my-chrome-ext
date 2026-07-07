@@ -1,0 +1,6 @@
+com/example/gmailauth/GmailReaderAuthApplication.class
+com/example/gmailauth/auth/AuthService.class
+com/example/gmailauth/auth/LoginForm.class
+com/example/gmailauth/auth/ApiLoginRequest.class
+com/example/gmailauth/auth/AppSession.class
+com/example/gmailauth/auth/AuthController.class
