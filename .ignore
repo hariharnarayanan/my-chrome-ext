@@ -34,3 +34,4 @@ data/
 hs_err_pid*
 replay_pid*
 .idea/
+gmail-messages.jsonl
